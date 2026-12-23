@@ -1,0 +1,10 @@
+C: 8 vertices; I: 12 vertices, 20 facets (exact enumeration)
+rotation group orders 24 60
+optimum from ../logs/local_CI.json: F*=1.065247584249853, active pairs 12, gamma^2=0.006786, rho=0.134283 (local lemma OK), orbit adds 720 rotations
+symmetry quaternions used: 59
+tiling OK: 48584 leaves cover the 4 charts exactly
+all leaves verified: pruned 45844, symmetry 1444, local 1296  (33.8s)
+THEOREM: max scale s* = 1/F* = 5/22 + 7/22 sqrt5 = 0.938748901931751  (in this checker's coordinates)
+edge ratio^2 (edge of largest P / edge of Q) = 135/242 + 35/242 sqrt5 ; edge ratio = 0.938748901931751
+edge ratio = 5/22 + 7/22 sqrt5 (exact, verified by squaring)
+PASS

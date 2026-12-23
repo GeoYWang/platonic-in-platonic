@@ -1,0 +1,24 @@
+D in T: S_up=0.9742777887, |W|=59, Tb=1.0
+  chart 0 level 1: 8 boxes, leaves 0, LPs 0, 0s
+  chart 0 level 2: 64 boxes, leaves 0, LPs 0, 0s
+  chart 0 level 3: 64 boxes, leaves 56, LPs 8, 0s
+  chart 0 level 4: 256 boxes, leaves 88, LPs 40, 0s
+  chart 0 level 5: 1184 boxes, leaves 196, LPs 248, 1s
+  chart 0 level 6: 2112 boxes, leaves 1116, LPs 820, 3s
+  chart 0 level 7: 1920 boxes, leaves 2988, LPs 1756, 5s
+  chart 0 level 8: 1152 boxes, leaves 4764, LPs 2836, 8s
+  chart 0 level 9: 960 boxes, leaves 5796, LPs 3412, 10s
+  chart 0 level 10: 1056 boxes, leaves 6624, LPs 4108, 12s
+  chart 0 level 11: 1056 boxes, leaves 7548, LPs 4612, 13s
+  chart 0 level 12: 672 boxes, leaves 8520, LPs 5284, 15s
+  chart 0 level 13: 1344 boxes, leaves 9024, LPs 5740, 16s
+  chart 0 level 14: 768 boxes, leaves 10272, LPs 6460, 18s
+  chart 0 level 15: 1152 boxes, leaves 10896, LPs 7204, 21s
+  chart 0 level 16: 672 boxes, leaves 11964, LPs 7924, 24s
+  chart 1 level 1: 8 boxes, leaves 12636, LPs 8212, 25s
+  chart 1 level 2: 64 boxes, leaves 12636, LPs 8212, 25s
+  chart 2 level 1: 8 boxes, leaves 12700, LPs 8212, 25s
+  chart 2 level 2: 64 boxes, leaves 12700, LPs 8212, 25s
+  chart 3 level 1: 8 boxes, leaves 12764, LPs 8212, 25s
+  chart 3 level 2: 64 boxes, leaves 12764, LPs 8212, 25s
+done: 12828 leaves, max level 16, LPs 8212, 25s

@@ -1,0 +1,9 @@
+== rho too large (rho=0.6 > gamma/(0.53 L))
+AssertionError
+== fake optimum (identity rotation)
+AssertionError: active gradients do not surround the origin (no local lemma)
+== one leaf dropped
+AssertionError: (0, Fraction(63, 64))
+== T in I with S_up below the explicit lower bound
+FAIL prune leaf [0, 14, 5558, 7608, 7655, 1]
+FAIL

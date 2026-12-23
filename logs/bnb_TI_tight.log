@@ -1,0 +1,27 @@
+T in I: S_up=0.9527859767495739, |W|=59, Tb=1.618033988749895
+  chart 0 level 1: 8 boxes, leaves 0, LPs 0, 0s
+  chart 0 level 2: 64 boxes, leaves 0, LPs 0, 0s
+  chart 0 level 3: 64 boxes, leaves 56, LPs 8, 0s
+  chart 0 level 4: 256 boxes, leaves 88, LPs 40, 0s
+  chart 0 level 5: 1376 boxes, leaves 172, LPs 248, 0s
+  chart 0 level 6: 1440 boxes, leaves 1368, LPs 992, 2s
+  chart 0 level 7: 1152 boxes, leaves 2664, LPs 1640, 3s
+  chart 0 level 8: 1152 boxes, leaves 3672, LPs 2492, 5s
+  chart 0 level 9: 1440 boxes, leaves 4644, LPs 3224, 6s
+  chart 0 level 10: 1344 boxes, leaves 5916, LPs 4172, 9s
+  chart 0 level 11: 768 boxes, leaves 7164, LPs 5084, 11s
+  chart 0 level 12: 1152 boxes, leaves 7788, LPs 5804, 13s
+  chart 0 level 13: 384 boxes, leaves 8892, LPs 6476, 15s
+  chart 0 level 14: 1536 boxes, leaves 9084, LPs 6764, 16s
+  chart 0 level 15: 960 boxes, leaves 10500, LPs 7772, 18s
+  chart 0 level 16: 384 boxes, leaves 11412, LPs 8660, 20s
+  chart 0 level 17: 1440 boxes, leaves 11616, LPs 8948, 21s
+  chart 0 level 18: 864 boxes, leaves 12948, LPs 9860, 23s
+  chart 0 level 19: 576 boxes, leaves 13740, LPs 10508, 25s
+  chart 1 level 1: 8 boxes, leaves 14316, LPs 10916, 27s
+  chart 1 level 2: 64 boxes, leaves 14316, LPs 10916, 27s
+  chart 2 level 1: 8 boxes, leaves 14380, LPs 10916, 27s
+  chart 2 level 2: 64 boxes, leaves 14380, LPs 10916, 27s
+  chart 3 level 1: 8 boxes, leaves 14444, LPs 10916, 27s
+  chart 3 level 2: 64 boxes, leaves 14444, LPs 10916, 27s
+done: 14508 leaves, max level 19, LPs 10916, 27s

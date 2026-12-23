@@ -1,0 +1,24 @@
+exclusion balls: 1440 copies, radius 0.001
+T in I: S_up=0.9527859767295653, |W|=59, Tb=1.618033988749895
+/mnt/attach/project-files/open-problems/platonic-in-platonic/code/bnb_lp.py:132: RuntimeWarning: invalid value encountered in sqrt
+  ok = (yy < 0.4) & (thc + 2 * yy / np.sqrt(1 - yy * yy) * (1 + 1e-9) < delta * (1 - 1e-6))
+  chart 0 level 1: 8 boxes, leaves 0, LPs 0, 0s
+  chart 0 level 2: 64 boxes, leaves 0, LPs 0, 0s
+  chart 0 level 3: 64 boxes, leaves 56, LPs 8, 0s
+  chart 0 level 4: 256 boxes, leaves 88, LPs 40, 0s
+  chart 0 level 5: 1376 boxes, leaves 172, LPs 248, 1s
+  chart 0 level 6: 1440 boxes, leaves 1368, LPs 992, 2s
+  chart 0 level 7: 1152 boxes, leaves 2664, LPs 1640, 4s
+  chart 0 level 8: 1152 boxes, leaves 3672, LPs 2492, 6s
+  chart 0 level 9: 1440 boxes, leaves 4644, LPs 3224, 8s
+  chart 0 level 10: 1344 boxes, leaves 5916, LPs 4172, 10s
+  chart 0 level 11: 768 boxes, leaves 7164, LPs 5084, 13s
+  chart 0 level 12: 1152 boxes, leaves 7788, LPs 5804, 14s
+  chart 0 level 13: 288 boxes, leaves 8904, LPs 6464, 16s
+  chart 1 level 1: 8 boxes, leaves 9192, LPs 6560, 16s
+  chart 1 level 2: 64 boxes, leaves 9192, LPs 6560, 16s
+  chart 2 level 1: 8 boxes, leaves 9256, LPs 6560, 16s
+  chart 2 level 2: 64 boxes, leaves 9256, LPs 6560, 16s
+  chart 3 level 1: 8 boxes, leaves 9320, LPs 6560, 16s
+  chart 3 level 2: 64 boxes, leaves 9320, LPs 6560, 16s
+done: 9384 leaves, max level 13, LPs 6560, 16s

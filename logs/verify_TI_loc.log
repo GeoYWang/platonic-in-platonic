@@ -1,0 +1,8 @@
+T: 4 vertices; I: 12 vertices, 20 facets; Tb = 1.618033988749895
+lower bound placement verified exactly: s >= 95278597673051811721402326948093/100000000000000000000000000000000 ~ 0.95278597673051812
+groups 12 60 symmetry quaternions 59
+tiling OK: 9384 leaves
+localisation mode: delta = 1/1000, symmetry orders 120, 24, 1440 copies of the explicit rotation
+all leaves verified: 7844 LP certificates, 1432 symmetry, 108 exclusion (16.9s)
+LOCALISATION: s(R) <= 0.952785976729565 < s_lo for every rotation R farther than 0.001 rad from all 1440 symmetric images of the explicit rotation; so every optimal rotation lies within 0.001 rad of one of them.
+PASS

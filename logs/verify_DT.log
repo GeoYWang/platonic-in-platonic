@@ -1,0 +1,8 @@
+D: 20 vertices; T: 4 vertices, 4 facets; Tb = 1.0
+lower bound placement verified exactly: s >= 60892361612116322107638387883617/62500000000000000000000000000000 ~ 0.97427778579386115
+groups 60 12 symmetry quaternions 59
+tiling OK: 12828 leaves
+all leaves verified: 11060 LP certificates, 1768 symmetry (22.1s)
+THEOREM: 0.974277785793861 <= max scale <= 0.974277788700000
+edge ratio in [0.1626315802186, 0.1626315807037]  (ratio^2 in [0.026449030884403, 0.026449031042191])
+PASS
